@@ -38,7 +38,7 @@ provider = "anthropic"
 
 # Data Loss Prevention (DLP)
 # Each pattern has a name, a regex, and an action.
-# action = "redact" (default): Reject the request with 400 Bad Request.
+# action = "block" (default): Reject the request with 400 Bad Request.
 # action = "redact": Replace matches with [REDACTED:<name>] and forward.
 # scan_responses: When true, upstream responses are also scanned and PII is redacted.
 [dlp]
